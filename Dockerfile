@@ -13,6 +13,7 @@ RUN mkdir -p /input /output
 VOLUME /input
 VOLUME /output
 
+# Include scripts
 RUN mkdir -p /scripts/
 ADD ./scripts/* /scripts/
 RUN chmod +x /scripts/*.sh
@@ -26,5 +27,5 @@ ADD ./entrypoint.sh /entrypoint.sh
 RUN chmod +x /entrypoint.sh
 ENTRYPOINT ["/entrypoint.sh"]
 
-# Dont run additional command
+# Dont run additional commands
 CMD ["tail", "-f", "/dev/null"]

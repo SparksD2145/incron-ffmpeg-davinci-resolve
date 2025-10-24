@@ -2,6 +2,10 @@
 
 This container image is intended for the ingestion and conversion of media from incompatible codecs to more suitable ones for Davinci Resolve.
 
+| Mountpoint | Purpose                                           |
+| ---------- | ------------------------------------------------- |
+| `/input`   | Ingestion folder, receives files to be converted. |
+
 ## Usage
 
 ```bash
@@ -13,5 +17,5 @@ docker run \
     -v /path/to/input:/input \
     -v /path/to/output:/output \
     --name 'dr-autoconverter' \
-    registry.iwrite.software/sparks/incron-ffmpeg-davinci-resolve:latest
+    registry.iwrite.software/sparks/incron-ffmpeg-davinci-resolve:latest-build
 ```

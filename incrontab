@@ -1,0 +1,1 @@
+/input    IN_CLOSE_WRITE  /scripts/process_media.sh $@/$#
